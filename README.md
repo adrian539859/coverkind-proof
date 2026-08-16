@@ -1,12 +1,30 @@
 # CoverKind Proof
 
-**See the concern. Compare coverage. Audit the change.**
+![CoverKind Proof — More proof. Less cover-up.](./docs/media/coverkind-cover.jpg)
 
-CoverKind Proof is an evidence-led makeup fitting room built for the YouCam API Skin AI & Apparel VTO Hackathon. It uses Skin Analysis and Makeup VTO to help someone inspect four controlled coverage states, then choose the lowest coverage that meets their own visual-change and preservation boundaries.
+**A makeup fitting room with receipts.**
 
-Live site: [coverkind-proof.adrianc.pro](https://coverkind-proof.adrianc.pro)
+CoverKind Proof uses YouCam Skin Analysis and Makeup VTO to help someone choose what matters, compare four controlled coverage looks, and start with the lightest convincing option.
 
-Demo video: [CoverKind Proof — How Little Coverage Is Enough?](https://youtu.be/Vnyk6hf5Wfc)
+**[Try the live experience](https://coverkind-proof.adrianc.pro)** · **[Watch the 76-second demo](https://youtu.be/Vnyk6hf5Wfc)**
+
+## The experience
+
+### One face. Four controlled looks.
+
+![Bare, Veil, Balance, and Full coverage shown on the same face](./docs/media/four-controlled-looks.jpg)
+
+### See the focus. Then choose less.
+
+![A YouCam Skin Analysis concern map leading to Veil as the lightest match](./docs/media/focus-to-lightest-match.jpg)
+
+### Drag the line. Trust your eyes.
+
+![The Change Lens comparing Bare and Veil side by side](./docs/media/change-lens.jpg)
+
+### Your face. Your proof.
+
+![The live CoverKind portrait-upload experience](./docs/media/try-it-live.jpg)
 
 ## Why it stands out
 
