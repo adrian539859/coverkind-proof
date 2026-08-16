@@ -1,0 +1,49 @@
+# dependencies
+node_modules/
+
+# next.js
+.next/
+.open-next/
+.wrangler/
+out/
+
+# production
+build/
+
+# local environment files
+.env*
+!.env.example
+.dev.vars*
+
+# testing
+coverage/
+
+# misc
+.DS_Store
+*.pem
+*.log
+
+# local production assets and authoring metadata
+/video/
+/devpost-assets/video-build/
+/devpost-assets/video-frames/
+/devpost-assets/*.mp4
+/AGENTS.md
+/CLAUDE.md
+
+# submission exports and local authoring material
+/devpost-assets/
+/COVERKIND_PROOF.md
+/DEVPOST_SUBMISSION.md
+/scripts/make-devpost-video.mjs
+/scripts/make-devpost-thumbnail.mjs
+
+# reproducible provider/debug artifacts not used by the app
+/public/demo/manifest.json
+/public/demo/masks/resize_image.png
+/public/demo/mina-original.png
+/public/demo/mina-original.webp
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts

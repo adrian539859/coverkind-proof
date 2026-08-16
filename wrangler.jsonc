@@ -1,0 +1,42 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "coverkind-proof",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-08-16",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "routes": [
+    {
+      "pattern": "coverkind-proof.adrianc.pro",
+      "custom_domain": true
+    }
+  ],
+  "ratelimits": [
+    {
+      "name": "LIVE_RATE_LIMITER",
+      "namespace_id": "2026081601",
+      "simple": {
+        "limit": 12,
+        "period": 60
+      }
+    }
+  ],
+  "secrets": {
+    "required": ["YOUCAM_API_KEY"]
+  },
+  "observability": {
+    "enabled": true,
+    "logs": {
+      "enabled": true,
+      "head_sampling_rate": 1
+    },
+    "traces": {
+      "enabled": true,
+      "head_sampling_rate": 0.1
+    }
+  },
+  "upload_source_maps": true
+}

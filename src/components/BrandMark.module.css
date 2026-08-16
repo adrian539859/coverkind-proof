@@ -1,0 +1,37 @@
+.mark {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.35rem;
+  color: var(--ink);
+  font-size: 1.05rem;
+  line-height: 1;
+  letter-spacing: -0.045em;
+  white-space: nowrap;
+}
+
+.mark[data-inverse] {
+  color: var(--paper);
+}
+
+.word {
+  font-weight: 720;
+}
+
+.proof {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+}
+
+.dot {
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 50%;
+  background: var(--signal);
+  transform: translateY(-0.08rem);
+}
+
+.mark[data-compact] .proof,
+.mark[data-compact] .dot {
+  display: none;
+}
